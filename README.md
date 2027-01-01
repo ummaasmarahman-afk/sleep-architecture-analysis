@@ -84,7 +84,9 @@ The individual subject metrics are available in [sleep_measures.csv](results/sle
 
 ## Reproduce the analysis
 
-The original analysis was performed using Python 3.13. Run the following from a terminal with Python installed:
+The analysis used Python 3.13 with MNE 1.13.2, NumPy 2.5.5, pandas 3.1.1 and Matplotlib 3.11.2. These versions are pinned in requirements.txt.
+
+Run the following from a terminal with Python installed:
 
 ```bash
 git clone https://github.com/ummaasmarahman-afk/sleep-architecture-analysis.git
